@@ -24,10 +24,10 @@ Note: All groups must test their search engine against `dataset/docs/` (**30 doc
 
 | Test ID | Typed Prefix | Expected Suggestions| Actual Output | Status | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `AT01` | `alg`        | `algorithms`, `algorithm`, `algebra`           |
-| `AT02` | `bin`        | `binary`                                       |
-| `AT03` | `net`        | `network`, `networks`, `networking`            |
-| `AT04` | `mem`        | `memory`, `memoization`                        |
+| `AP01` | `alg`        | `algorithms`, `algorithm`, `algebra`           |
+| `AP02` | `bin`        | `binary`                                       |
+| `AP03` | `net`        | `network`, `networks`, `networking`            |
+| `AP04` | `mem`        | `memory`, `memoization`                        |
 
 ---
 
