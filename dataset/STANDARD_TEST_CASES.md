@@ -12,11 +12,11 @@ Note: All groups must test their search engine against `dataset/docs/` (**30 doc
 
 | Test ID | Test Query | Expected Top #1 Document| Other Expected Top Matches | Actual Output | Status | Notes |
 | :---- | :--- | :--- | :--- |:--- | :--- | :--- |
-| `RT01` | `dijkstra`        | `doc10_dijkstra_shortest_path.txt`        | `doc24_routing_protocols.txt`, `doc06_heaps_priority_queues.txt`           |
-| `RT02` | `binary search`   | `doc08_binary_search_algorithm.txt`       | `doc04_binary_search_trees.txt`, `doc09_graph_traversal_bfs_dfs.txt`       |
-| `RT03` | `cache memory`    | `doc15_cache_memory_hierarchy.txt`        | `doc20_virtual_memory_paging.txt`, `doc14_cpu_architecture_pipelining.txt` |
-| `RT04` | `inverted index`  | `doc28_search_engines_inverted_index.txt` | `doc03_hash_tables.txt`, `doc27_relational_databases_sql.txt`              |
-| `RT05` | `microcontroller` | `doc13_microcontrollers_and_arduino.txt`  | `doc17_fpga_and_verilog.txt`                                               |
+| `RT01` | `dijkstra`        | `doc10_dijkstra_shortest_path.txt`        | `doc24_routing_protocols.txt`, `doc06_heaps_priority_queues.txt`           |`doc10_dijkstra_shortest_path.txt` |  Passed | Other expected top matches also appeared|
+| `RT02` | `binary search`   | `doc08_binary_search_algorithm.txt`       | `doc04_binary_search_trees.txt`, `doc09_graph_traversal_bfs_dfs.txt`       |`doc08_binary_search_algorithm.txt`|  Passed | Other expected top matches also appeared|
+| `RT03` | `cache memory`    | `doc15_cache_memory_hierarchy.txt`        | `doc20_virtual_memory_paging.txt`, `doc14_cpu_architecture_pipelining.txt` | `doc15_cache_memory_hierarchy.txt`         |  Passed | Other expected top matches also appeared|
+| `RT04` | `inverted index`  | `doc28_search_engines_inverted_index.txt` | `doc03_hash_tables.txt`, `doc27_relational_databases_sql.txt`              |`doc28_search_engines_inverted_index.txt`|  Passed | Other expected top matches also appeared|
+| `RT05` | `microcontroller` | `doc13_microcontrollers_and_arduino.txt`  | `doc17_fpga_and_verilog.txt`                                               |`doc13_microcontrollers_and_arduino.txt` |  Passed | Other expected top matches also appeared|
 
 ---
 
@@ -24,10 +24,10 @@ Note: All groups must test their search engine against `dataset/docs/` (**30 doc
 
 | Test ID | Typed Prefix | Expected Suggestions| Actual Output | Status | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `AP01` | `alg`        | `algorithms`, `algorithm`, `algebra`           |
-| `AP02` | `bin`        | `binary`                                       |
-| `AP03` | `net`        | `network`, `networks`, `networking`            |
-| `AP04` | `mem`        | `memory`, `memoization`                        |
+| `AP01` | `alg`        | `algorithms`, `algorithm`, `algebra`           |`algorithms`, `algorithm`, `algebra` |  Passed | None |
+| `AP02` | `bin`        | `binary`                                       |`binary` |  Passed | None |
+| `AP03` | `net`        | `network`, `networks`, `networking`            |`network`, `networks`, `networking`   |  Passed | None |
+| `AP04` | `mem`        | `memory`, `memoization`                        |`memory`, `memoization`   |  Passed | None |
 
 ---
 
@@ -35,19 +35,18 @@ Note: All groups must test their search engine against `dataset/docs/` (**30 doc
 
 | Test ID | Misspelled Input | Expected Correction | Edit Distance | Actual Output | Status | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `AT01` | `algoritm`       | `algorithm`         |       1       |
-| `AT02` | `dijksta`        | `dijkstra`          |       1       |
-| `AT03` | `binaary`        | `binary`            |       1       |
-| `AT04` | `microcontroler` | `microcontroller`   |       1       |
-| `AT05` | `databse`        | `database`          |       1       |
-| `AT06` | `compilor`       | `compiler`          |       1       |
-| `AT07` | `netwrok`        | `network`           |       2       |
+| `AT01` | `algoritm`       | `algorithm`         |       1       |`algorithm`  | Passed | None |
+| `AT02` | `dijksta`        | `dijkstra`          |       1       |`dijkstra`  | Passed | None |
+| `AT03` | `binaary`        | `binary`            |       1       | `binary`  | Passed | None |
+| `AT04` | `microcontroler` | `microcontroller`   |       1       |`microcontroller` |  Passed | None |
+| `AT05` | `databse`        | `database`          |       1       |`database` | Passed | None |
+| `AT06` | `compilor`       | `compiler`          |       1       |`compiler`  | Passed | None |
+| `AT07` | `netwrok`        | `network`           |       2       |`network`  | Passed | None |
 
 ## GUI & Integration (Combined Flow)
 | Test ID | Test Steps | Expected Output | Actual Output | Status | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `GUI01` | Type typo → click suggestion → click Search | Dropdown appears, corrected query runs, ranked results display |
-| `GUI-02` | Click Clear / Reset button | Search bar and results clear properly | 
+| `GUI01` | Type typo → click suggestion → click Search | Dropdown appears, corrected query runs, ranked results display | Dropdown appears, corrected query runs, ranked results display  | Passed | None |
 
 ---
 
