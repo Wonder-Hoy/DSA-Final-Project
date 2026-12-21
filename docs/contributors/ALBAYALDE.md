@@ -18,7 +18,7 @@ Responsible for end-to-end quality assurance and technical documentation across 
 -   **Documentation:** Maintains the repository's `README.md`, setup/usage instructions, feature guides, complete test result logs and paper documentation. 
 
 ## Files
-
+`STANDARD_TEST_CASES.md` -  for structured test plan and bug report
 
 
 
